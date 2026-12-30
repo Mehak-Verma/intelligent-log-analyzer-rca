@@ -50,7 +50,6 @@ dashboard.py            -> Streamlit triage UI & dynamic benchmarking
 
 ```text
 intelligent-log-analyzer-rca/
-├── assets/                     # (Optional) Dashboard screenshots
 ├── log_generator.py            # Multi-threaded microservice log simulator
 ├── log_masker.py               # Regex structural template masker
 ├── anomaly_detector.py         # TF-IDF + Isolation Forest anomaly detector
