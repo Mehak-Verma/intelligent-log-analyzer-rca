@@ -1,0 +1,28 @@
+[2026-12-30T16:36:35.813951] [PAYMENT_GATEWAY] [13436] [ERROR] - Gateway timeout connecting to external provider IP 6690.
+[2026-12-30T16:36:40.182643] [PAYMENT_GATEWAY] [13436] [ERROR] - Gateway timeout connecting to external provider IP 3810.
+[2026-12-30T16:36:40.709654] [DATABASE_ENGINE] [16584] [ERROR] - Connection lost to replica node IP 5498. Retrying.
+[2026-12-30T16:36:41.029785] [PAYMENT_GATEWAY] [13436] [ERROR] - Gateway timeout connecting to external provider IP 1663.
+[2026-12-30T16:36:41.552146] [DATABASE_ENGINE] [16584] [ERROR] - Connection lost to replica node IP 3250. Retrying.
+[2026-12-30T16:36:44.799299] [PAYMENT_GATEWAY] [13436] [ERROR] - Transaction txn_3122 declined: Insufficient funds.
+[2026-12-30T16:36:47.707540] [DATABASE_ENGINE] [16584] [ERROR] - Connection lost to replica node IP 1685. Retrying.
+[2026-12-30T16:36:47.878166] [PAYMENT_GATEWAY] [13436] [ERROR] - Transaction txn_9267 declined: Insufficient funds.
+[2026-12-30T16:36:48.580722] [PAYMENT_GATEWAY] [13436] [ERROR] - Gateway timeout connecting to external provider IP 7684.
+[2026-12-30T16:36:48.646111] [DATABASE_ENGINE] [16584] [ERROR] - Connection lost to replica node IP 6482. Retrying.
+[2026-12-30T16:36:49.259727] [DATABASE_ENGINE] [16584] [ERROR] - Connection lost to replica node IP 7654. Retrying.
+[2026-12-30T16:36:50.311079] [DATABASE_ENGINE] [16584] [ERROR] - Deadlock detected on transaction txn_7048. Rolling back.
+[2026-12-30T16:36:50.351593] [PAYMENT_GATEWAY] [13436] [ERROR] - Transaction txn_2977 declined: Insufficient funds.
+[2026-12-30T16:36:51.293766] [PAYMENT_GATEWAY] [13436] [ERROR] - Gateway timeout connecting to external provider IP 7452.
+[2026-12-30T16:36:52.188395] [AUTH_SERVICE] [6228] [ERROR] - Unauthorized access attempt detected from IP 9224 for token_192.168.1.201
+[2026-12-30T16:36:53.031764] [DATABASE_ENGINE] [16584] [ERROR] - Connection lost to replica node IP 7538. Retrying.
+[2026-12-30T16:36:55.367051] [AUTH_SERVICE] [6228] [ERROR] - Password validation failed for user_4806 due to timeout.
+[2026-12-30T16:36:56.174938] [PAYMENT_GATEWAY] [13436] [ERROR] - Gateway timeout connecting to external provider IP 1053.
+[2026-12-30T16:36:56.285517] [AUTH_SERVICE] [6228] [ERROR] - Password validation failed for user_5341 due to timeout.
+[2026-12-30T16:36:57.273844] [PAYMENT_GATEWAY] [13436] [ERROR] - Transaction txn_6507 declined: Insufficient funds.
+[2026-12-30T16:36:57.275994] [AUTH_SERVICE] [6228] [ERROR] - Unauthorized access attempt detected from IP 3497 for token_192.168.1.253
+[2026-12-30T16:36:59.290533] [AUTH_SERVICE] [6228] [ERROR] - Password validation failed for user_6845 due to timeout.
+[2026-12-30T16:36:59.631715] [AUTH_SERVICE] [6228] [ERROR] - Password validation failed for user_9339 due to timeout.
+[2026-12-30T16:36:59.835701] [PAYMENT_GATEWAY] [13436] [ERROR] - Gateway timeout connecting to external provider IP 8297.
+[2026-12-30T16:37:00.991312] [PAYMENT_GATEWAY] [13436] [ERROR] - Gateway timeout connecting to external provider IP 5867.
+[2026-12-30T16:37:01.341196] [PAYMENT_GATEWAY] [13436] [ERROR] - Transaction txn_2717 declined: Insufficient funds.
+[2026-12-30T16:37:02.560237] [DATABASE_ENGINE] [16584] [ERROR] - Deadlock detected on transaction txn_1730. Rolling back.
+[2026-12-30T16:37:03.901669] [AUTH_SERVICE] [6228] [ERROR] - Password validation failed for user_8715 due to timeout.

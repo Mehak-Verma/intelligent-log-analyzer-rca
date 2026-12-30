@@ -1,0 +1,294 @@
+[2026-12-30T16:36:34.884950] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_3986 from IP 192.168.1.130
+[2026-12-30T16:36:34.886128] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 7225
+[2026-12-30T16:36:34.890588] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 7423
+[2026-12-30T16:36:35.063620] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 1094
+[2026-12-30T16:36:35.115696] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_8729 from IP 192.168.1.203
+[2026-12-30T16:36:35.124440] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_1880 initiated for amount $494
+[2026-12-30T16:36:35.330306] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_5234 initiated for amount $204
+[2026-12-30T16:36:35.530511] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 3831ms for session_112.
+[2026-12-30T16:36:35.606669] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_1303.
+[2026-12-30T16:36:35.762918] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 3662ms for session_463.
+[2026-12-30T16:36:35.813951] [PAYMENT_GATEWAY] [13436] [ERROR] - Gateway timeout connecting to external provider IP 6690.
+[2026-12-30T16:36:35.819620] [AUTH_SERVICE] [6228] [INFO] - Token token_4429 refreshed successfully.
+[2026-12-30T16:36:35.937085] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 2306
+[2026-12-30T16:36:36.011815] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_3303 initiated for amount $214
+[2026-12-30T16:36:36.061664] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_1035 from IP 192.168.1.39
+[2026-12-30T16:36:36.246134] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 9896
+[2026-12-30T16:36:36.324919] [AUTH_SERVICE] [6228] [INFO] - Token token_8507 refreshed successfully.
+[2026-12-30T16:36:36.352650] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 8849
+[2026-12-30T16:36:36.555552] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_4486 initiated for amount $203
+[2026-12-30T16:36:36.634795] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_8461.
+[2026-12-30T16:36:36.659491] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_9110.
+[2026-12-30T16:36:36.735727] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 9908ms for session_211.
+[2026-12-30T16:36:36.929236] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_8597.
+[2026-12-30T16:36:37.081607] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 2437
+[2026-12-30T16:36:37.137680] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_4241 initiated for amount $47
+[2026-12-30T16:36:37.356760] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_9630.
+[2026-12-30T16:36:37.528680] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_5423 initiated for amount $370
+[2026-12-30T16:36:37.547127] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_5610 from IP 192.168.1.183
+[2026-12-30T16:36:37.568586] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 4355ms for session_499.
+[2026-12-30T16:36:37.650909] [AUTH_SERVICE] [6228] [INFO] - Token token_6919 refreshed successfully.
+[2026-12-30T16:36:37.786176] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_2829.
+[2026-12-30T16:36:37.941253] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_6561 initiated for amount $197
+[2026-12-30T16:36:38.023369] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 7335ms for session_427.
+[2026-12-30T16:36:38.159748] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_7920 from IP 192.168.1.145
+[2026-12-30T16:36:38.440409] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 8829ms for session_34.
+[2026-12-30T16:36:38.441752] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_4133.
+[2026-12-30T16:36:38.450611] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_7920 from IP 192.168.1.165
+[2026-12-30T16:36:38.663420] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 7615
+[2026-12-30T16:36:38.695459] [AUTH_SERVICE] [6228] [INFO] - Token token_1844 refreshed successfully.
+[2026-12-30T16:36:38.894821] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 8769ms for session_254.
+[2026-12-30T16:36:39.045289] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 4706ms for session_422.
+[2026-12-30T16:36:39.079271] [AUTH_SERVICE] [6228] [INFO] - Token token_3002 refreshed successfully.
+[2026-12-30T16:36:39.159617] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_2651.
+[2026-12-30T16:36:39.276484] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 7641ms for session_112.
+[2026-12-30T16:36:39.446054] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_4676 from IP 192.168.1.59
+[2026-12-30T16:36:39.498401] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_8183 initiated for amount $299
+[2026-12-30T16:36:39.704955] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_1372.
+[2026-12-30T16:36:39.727607] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 6840ms for session_426.
+[2026-12-30T16:36:39.932563] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_1947 initiated for amount $493
+[2026-12-30T16:36:40.143703] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_7056.
+[2026-12-30T16:36:40.182643] [PAYMENT_GATEWAY] [13436] [ERROR] - Gateway timeout connecting to external provider IP 3810.
+[2026-12-30T16:36:40.190936] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 4467ms for session_200.
+[2026-12-30T16:36:40.420295] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 1899
+[2026-12-30T16:36:40.507619] [AUTH_SERVICE] [6228] [INFO] - Token token_8030 refreshed successfully.
+[2026-12-30T16:36:40.578907] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_8242 initiated for amount $97
+[2026-12-30T16:36:40.709654] [DATABASE_ENGINE] [16584] [ERROR] - Connection lost to replica node IP 5498. Retrying.
+[2026-12-30T16:36:40.880408] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_4186 initiated for amount $351
+[2026-12-30T16:36:40.884026] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_2662.
+[2026-12-30T16:36:41.029785] [PAYMENT_GATEWAY] [13436] [ERROR] - Gateway timeout connecting to external provider IP 1663.
+[2026-12-30T16:36:41.209471] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 7407ms for session_279.
+[2026-12-30T16:36:41.281629] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_6264.
+[2026-12-30T16:36:41.295333] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_7417 from IP 192.168.1.89
+[2026-12-30T16:36:41.400495] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 7794
+[2026-12-30T16:36:41.529306] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_7047 from IP 192.168.1.231
+[2026-12-30T16:36:41.552146] [DATABASE_ENGINE] [16584] [ERROR] - Connection lost to replica node IP 3250. Retrying.
+[2026-12-30T16:36:41.598639] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_9874.
+[2026-12-30T16:36:41.825017] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_8415.
+[2026-12-30T16:36:41.938333] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 1125
+[2026-12-30T16:36:41.996627] [AUTH_SERVICE] [6228] [INFO] - Token token_4756 refreshed successfully.
+[2026-12-30T16:36:42.009188] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 5485
+[2026-12-30T16:36:42.207447] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 8159
+[2026-12-30T16:36:42.297664] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 4446
+[2026-12-30T16:36:42.488030] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_7528 from IP 192.168.1.15
+[2026-12-30T16:36:42.554462] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 9408ms for session_108.
+[2026-12-30T16:36:42.731795] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_6426 from IP 192.168.1.149
+[2026-12-30T16:36:42.738295] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 3100
+[2026-12-30T16:36:42.839397] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 5298ms for session_341.
+[2026-12-30T16:36:42.880324] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_6861 initiated for amount $459
+[2026-12-30T16:36:43.031184] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 5105ms for session_270.
+[2026-12-30T16:36:43.074833] [AUTH_SERVICE] [6228] [INFO] - Token token_6635 refreshed successfully.
+[2026-12-30T16:36:43.113478] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_5142 initiated for amount $315
+[2026-12-30T16:36:43.272666] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 2081
+[2026-12-30T16:36:43.365137] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 2312
+[2026-12-30T16:36:43.442429] [AUTH_SERVICE] [6228] [INFO] - Token token_4393 refreshed successfully.
+[2026-12-30T16:36:43.550979] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_4141 from IP 192.168.1.187
+[2026-12-30T16:36:43.653263] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 4958
+[2026-12-30T16:36:43.761512] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 8143ms for session_282.
+[2026-12-30T16:36:43.824650] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_3301.
+[2026-12-30T16:36:44.124922] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_4533 initiated for amount $36
+[2026-12-30T16:36:44.125677] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 5786ms for session_102.
+[2026-12-30T16:36:44.246178] [AUTH_SERVICE] [6228] [INFO] - Token token_8250 refreshed successfully.
+[2026-12-30T16:36:44.270692] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 3609
+[2026-12-30T16:36:44.435376] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_9046 from IP 192.168.1.193
+[2026-12-30T16:36:44.519316] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 7443
+[2026-12-30T16:36:44.582334] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_2624 from IP 192.168.1.123
+[2026-12-30T16:36:44.656285] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 6773
+[2026-12-30T16:36:44.799299] [PAYMENT_GATEWAY] [13436] [ERROR] - Transaction txn_3122 declined: Insufficient funds.
+[2026-12-30T16:36:44.946953] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 5755
+[2026-12-30T16:36:45.033311] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_5091 from IP 192.168.1.53
+[2026-12-30T16:36:45.040567] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 5559
+[2026-12-30T16:36:45.273146] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 4454ms for session_240.
+[2026-12-30T16:36:45.382626] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_1385.
+[2026-12-30T16:36:45.497637] [AUTH_SERVICE] [6228] [INFO] - Token token_2862 refreshed successfully.
+[2026-12-30T16:36:45.550963] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 2076
+[2026-12-30T16:36:45.600534] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 2725
+[2026-12-30T16:36:45.704988] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_2157 from IP 192.168.1.115
+[2026-12-30T16:36:45.879300] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_1314.
+[2026-12-30T16:36:45.976186] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_9836 initiated for amount $55
+[2026-12-30T16:36:46.024714] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 5029ms for session_157.
+[2026-12-30T16:36:46.190681] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 5470
+[2026-12-30T16:36:46.260810] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_3048 from IP 192.168.1.143
+[2026-12-30T16:36:46.276001] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 1641
+[2026-12-30T16:36:46.379983] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 3674
+[2026-12-30T16:36:46.605775] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_1818.
+[2026-12-30T16:36:46.635558] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_1412 from IP 192.168.1.123
+[2026-12-30T16:36:46.688084] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 1195ms for session_446.
+[2026-12-30T16:36:46.843239] [AUTH_SERVICE] [6228] [INFO] - Token token_9017 refreshed successfully.
+[2026-12-30T16:36:46.951780] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_3236.
+[2026-12-30T16:36:46.988174] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_6542.
+[2026-12-30T16:36:47.003531] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 4245ms for session_100.
+[2026-12-30T16:36:47.308598] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_2594.
+[2026-12-30T16:36:47.431360] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_7218.
+[2026-12-30T16:36:47.453583] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 2101
+[2026-12-30T16:36:47.563062] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 9360
+[2026-12-30T16:36:47.707540] [DATABASE_ENGINE] [16584] [ERROR] - Connection lost to replica node IP 1685. Retrying.
+[2026-12-30T16:36:47.764248] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_9363 from IP 192.168.1.12
+[2026-12-30T16:36:47.878166] [PAYMENT_GATEWAY] [13436] [ERROR] - Transaction txn_9267 declined: Insufficient funds.
+[2026-12-30T16:36:47.884770] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 8471ms for session_213.
+[2026-12-30T16:36:48.123328] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_8774 from IP 192.168.1.83
+[2026-12-30T16:36:48.186070] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 5067
+[2026-12-30T16:36:48.209642] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 6352
+[2026-12-30T16:36:48.432849] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 2856ms for session_294.
+[2026-12-30T16:36:48.484696] [AUTH_SERVICE] [6228] [INFO] - Token token_8858 refreshed successfully.
+[2026-12-30T16:36:48.580722] [PAYMENT_GATEWAY] [13436] [ERROR] - Gateway timeout connecting to external provider IP 7684.
+[2026-12-30T16:36:48.646111] [DATABASE_ENGINE] [16584] [ERROR] - Connection lost to replica node IP 6482. Retrying.
+[2026-12-30T16:36:48.714520] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_5512 initiated for amount $480
+[2026-12-30T16:36:48.763589] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_1244.
+[2026-12-30T16:36:48.765741] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 1101ms for session_72.
+[2026-12-30T16:36:48.871591] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_8852.
+[2026-12-30T16:36:48.957405] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 2848
+[2026-12-30T16:36:49.061834] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 5328
+[2026-12-30T16:36:49.259727] [DATABASE_ENGINE] [16584] [ERROR] - Connection lost to replica node IP 7654. Retrying.
+[2026-12-30T16:36:49.365229] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_1643 from IP 192.168.1.189
+[2026-12-30T16:36:49.372528] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_5061.
+[2026-12-30T16:36:49.386125] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 9114
+[2026-12-30T16:36:49.624977] [AUTH_SERVICE] [6228] [INFO] - Token token_3413 refreshed successfully.
+[2026-12-30T16:36:49.857674] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 5931ms for session_329.
+[2026-12-30T16:36:49.868304] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_4359.
+[2026-12-30T16:36:49.894274] [AUTH_SERVICE] [6228] [INFO] - Token token_6298 refreshed successfully.
+[2026-12-30T16:36:50.266061] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_6468 from IP 192.168.1.160
+[2026-12-30T16:36:50.311079] [DATABASE_ENGINE] [16584] [ERROR] - Deadlock detected on transaction txn_7048. Rolling back.
+[2026-12-30T16:36:50.351593] [PAYMENT_GATEWAY] [13436] [ERROR] - Transaction txn_2977 declined: Insufficient funds.
+[2026-12-30T16:36:50.555555] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 7629ms for session_199.
+[2026-12-30T16:36:50.589121] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 3564
+[2026-12-30T16:36:50.675919] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_6329.
+[2026-12-30T16:36:50.809928] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_1294 initiated for amount $255
+[2026-12-30T16:36:50.861017] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 4686ms for session_261.
+[2026-12-30T16:36:50.962323] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 2740
+[2026-12-30T16:36:51.171533] [AUTH_SERVICE] [6228] [INFO] - Token token_2123 refreshed successfully.
+[2026-12-30T16:36:51.243872] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 6216
+[2026-12-30T16:36:51.293766] [PAYMENT_GATEWAY] [13436] [ERROR] - Gateway timeout connecting to external provider IP 7452.
+[2026-12-30T16:36:51.316210] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_4515.
+[2026-12-30T16:36:51.539228] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 3413
+[2026-12-30T16:36:51.544880] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_8871.
+[2026-12-30T16:36:51.594534] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_8438 from IP 192.168.1.47
+[2026-12-30T16:36:51.851434] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_8450 from IP 192.168.1.48
+[2026-12-30T16:36:52.007793] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_2419.
+[2026-12-30T16:36:52.025072] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 5233ms for session_93.
+[2026-12-30T16:36:52.188395] [AUTH_SERVICE] [6228] [ERROR] - Unauthorized access attempt detected from IP 9224 for token_192.168.1.201
+[2026-12-30T16:36:52.305568] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 6094
+[2026-12-30T16:36:52.466685] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 4454
+[2026-12-30T16:36:52.558850] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 8345ms for session_227.
+[2026-12-30T16:36:52.655423] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_2187 from IP 192.168.1.140
+[2026-12-30T16:36:52.838990] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_5025 from IP 192.168.1.59
+[2026-12-30T16:36:52.873043] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_6528.
+[2026-12-30T16:36:53.031764] [DATABASE_ENGINE] [16584] [ERROR] - Connection lost to replica node IP 7538. Retrying.
+[2026-12-30T16:36:53.215666] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_7307.
+[2026-12-30T16:36:53.226215] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 4697
+[2026-12-30T16:36:53.364202] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_5363 initiated for amount $335
+[2026-12-30T16:36:53.473517] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 4676ms for session_286.
+[2026-12-30T16:36:53.590602] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 1871
+[2026-12-30T16:36:53.673797] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_1747 from IP 192.168.1.189
+[2026-12-30T16:36:53.776285] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_4701 from IP 192.168.1.196
+[2026-12-30T16:36:53.936880] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 5008ms for session_423.
+[2026-12-30T16:36:53.963973] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 5468
+[2026-12-30T16:36:54.115867] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 6352
+[2026-12-30T16:36:54.212404] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 8660
+[2026-12-30T16:36:54.214092] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_2314.
+[2026-12-30T16:36:54.481316] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 4559
+[2026-12-30T16:36:54.515557] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 6935
+[2026-12-30T16:36:54.648986] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_1144.
+[2026-12-30T16:36:54.678893] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 6511
+[2026-12-30T16:36:54.828746] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 5054
+[2026-12-30T16:36:54.864378] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 4700
+[2026-12-30T16:36:54.901881] [AUTH_SERVICE] [6228] [INFO] - Token token_8631 refreshed successfully.
+[2026-12-30T16:36:55.024542] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 6765ms for session_378.
+[2026-12-30T16:36:55.139199] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_1269 initiated for amount $99
+[2026-12-30T16:36:55.264610] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_4197 initiated for amount $421
+[2026-12-30T16:36:55.300524] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 2119ms for session_320.
+[2026-12-30T16:36:55.367051] [AUTH_SERVICE] [6228] [ERROR] - Password validation failed for user_4806 due to timeout.
+[2026-12-30T16:36:55.396714] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 1616
+[2026-12-30T16:36:55.482998] [AUTH_SERVICE] [6228] [INFO] - Token token_1259 refreshed successfully.
+[2026-12-30T16:36:55.752031] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 7308
+[2026-12-30T16:36:55.759515] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 7243
+[2026-12-30T16:36:55.866054] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_6527.
+[2026-12-30T16:36:56.174938] [PAYMENT_GATEWAY] [13436] [ERROR] - Gateway timeout connecting to external provider IP 1053.
+[2026-12-30T16:36:56.233915] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 3434ms for session_371.
+[2026-12-30T16:36:56.285517] [AUTH_SERVICE] [6228] [ERROR] - Password validation failed for user_5341 due to timeout.
+[2026-12-30T16:36:56.373932] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 3709
+[2026-12-30T16:36:56.385171] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_4586.
+[2026-12-30T16:36:56.388136] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_9720 from IP 192.168.1.167
+[2026-12-30T16:36:56.643837] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_3209 initiated for amount $440
+[2026-12-30T16:36:56.671644] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 1145ms for session_17.
+[2026-12-30T16:36:56.697504] [AUTH_SERVICE] [6228] [INFO] - Token token_6853 refreshed successfully.
+[2026-12-30T16:36:56.816020] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_7025.
+[2026-12-30T16:36:57.046090] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_1130 from IP 192.168.1.25
+[2026-12-30T16:36:57.063693] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 6203
+[2026-12-30T16:36:57.078816] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 1476ms for session_445.
+[2026-12-30T16:36:57.272625] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 2805
+[2026-12-30T16:36:57.273844] [PAYMENT_GATEWAY] [13436] [ERROR] - Transaction txn_6507 declined: Insufficient funds.
+[2026-12-30T16:36:57.275994] [AUTH_SERVICE] [6228] [ERROR] - Unauthorized access attempt detected from IP 3497 for token_192.168.1.253
+[2026-12-30T16:36:57.417464] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 5588
+[2026-12-30T16:36:57.620930] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_2842.
+[2026-12-30T16:36:57.711868] [AUTH_SERVICE] [6228] [INFO] - Token token_7300 refreshed successfully.
+[2026-12-30T16:36:57.918588] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 2501
+[2026-12-30T16:36:58.099966] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 3209
+[2026-12-30T16:36:58.162996] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_3690 from IP 192.168.1.39
+[2026-12-30T16:36:58.241637] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 7596
+[2026-12-30T16:36:58.594627] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_2539 initiated for amount $187
+[2026-12-30T16:36:58.657970] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_3248.
+[2026-12-30T16:36:58.725848] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 4968ms for session_224.
+[2026-12-30T16:36:58.918603] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 3572ms for session_270.
+[2026-12-30T16:36:59.013650] [AUTH_SERVICE] [6228] [INFO] - Token token_9083 refreshed successfully.
+[2026-12-30T16:36:59.050363] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 1604
+[2026-12-30T16:36:59.290533] [AUTH_SERVICE] [6228] [ERROR] - Password validation failed for user_6845 due to timeout.
+[2026-12-30T16:36:59.299453] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_2351.
+[2026-12-30T16:36:59.353315] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 1840ms for session_175.
+[2026-12-30T16:36:59.428124] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 8935
+[2026-12-30T16:36:59.469397] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_8232.
+[2026-12-30T16:36:59.594827] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_3897.
+[2026-12-30T16:36:59.631715] [AUTH_SERVICE] [6228] [ERROR] - Password validation failed for user_9339 due to timeout.
+[2026-12-30T16:36:59.811714] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 9874
+[2026-12-30T16:36:59.835701] [PAYMENT_GATEWAY] [13436] [ERROR] - Gateway timeout connecting to external provider IP 8297.
+[2026-12-30T16:37:00.011451] [AUTH_SERVICE] [6228] [INFO] - Token token_4276 refreshed successfully.
+[2026-12-30T16:37:00.134483] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_3034 initiated for amount $290
+[2026-12-30T16:37:00.302061] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_1154.
+[2026-12-30T16:37:00.305573] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 1710ms for session_164.
+[2026-12-30T16:37:00.320071] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_1407.
+[2026-12-30T16:37:00.449418] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 3878
+[2026-12-30T16:37:00.474377] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 6888ms for session_321.
+[2026-12-30T16:37:00.606067] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 1965
+[2026-12-30T16:37:00.805478] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_8612 from IP 192.168.1.93
+[2026-12-30T16:37:00.885443] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 9148ms for session_443.
+[2026-12-30T16:37:00.991312] [PAYMENT_GATEWAY] [13436] [ERROR] - Gateway timeout connecting to external provider IP 5867.
+[2026-12-30T16:37:01.301096] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_5842.
+[2026-12-30T16:37:01.308923] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 1939ms for session_498.
+[2026-12-30T16:37:01.341196] [PAYMENT_GATEWAY] [13436] [ERROR] - Transaction txn_2717 declined: Insufficient funds.
+[2026-12-30T16:37:01.614548] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 5386
+[2026-12-30T16:37:01.674224] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_5028 from IP 192.168.1.168
+[2026-12-30T16:37:01.702684] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 8065
+[2026-12-30T16:37:01.926222] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 4135ms for session_293.
+[2026-12-30T16:37:02.124566] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 2033
+[2026-12-30T16:37:02.146408] [AUTH_SERVICE] [6228] [INFO] - Token token_7231 refreshed successfully.
+[2026-12-30T16:37:02.304849] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_1594 initiated for amount $357
+[2026-12-30T16:37:02.399181] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 3841ms for session_87.
+[2026-12-30T16:37:02.427068] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_4796 initiated for amount $230
+[2026-12-30T16:37:02.560237] [DATABASE_ENGINE] [16584] [ERROR] - Deadlock detected on transaction txn_1730. Rolling back.
+[2026-12-30T16:37:02.560965] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_2816 from IP 192.168.1.223
+[2026-12-30T16:37:02.687987] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_6874 from IP 192.168.1.171
+[2026-12-30T16:37:02.739409] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 8116
+[2026-12-30T16:37:02.931139] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 7178ms for session_151.
+[2026-12-30T16:37:03.055042] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_7039.
+[2026-12-30T16:37:03.071520] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 7627
+[2026-12-30T16:37:03.145581] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 8234
+[2026-12-30T16:37:03.161955] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_5516 from IP 192.168.1.184
+[2026-12-30T16:37:03.453436] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_3782 from IP 192.168.1.95
+[2026-12-30T16:37:03.512242] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 6012
+[2026-12-30T16:37:03.598084] [PAYMENT_GATEWAY] [13436] [INFO] - Invoice compiled for txn_9168.
+[2026-12-30T16:37:03.724222] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 7929
+[2026-12-30T16:37:03.811187] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 2110ms for session_394.
+[2026-12-30T16:37:03.901669] [AUTH_SERVICE] [6228] [ERROR] - Password validation failed for user_8715 due to timeout.
+[2026-12-30T16:37:03.924528] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 6680
+[2026-12-30T16:37:03.941733] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_1098 initiated for amount $377
+[2026-12-30T16:37:04.155168] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 5535ms for session_269.
+[2026-12-30T16:37:04.157368] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_9011.
+[2026-12-30T16:37:04.253277] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_3803 initiated for amount $292
+[2026-12-30T16:37:04.314919] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 1381
+[2026-12-30T16:37:04.393495] [AUTH_SERVICE] [6228] [INFO] - User profile requested for user_9027.
+[2026-12-30T16:37:04.426425] [DATABASE_ENGINE] [16584] [INFO] - Query optimization executed in 8793ms for session_499.
+[2026-12-30T16:37:04.445677] [PAYMENT_GATEWAY] [13436] [INFO] - Payment gateway handshake successful with provider IP 9959
+[2026-12-30T16:37:04.576013] [AUTH_SERVICE] [6228] [INFO] - User login successful for session user_9536 from IP 192.168.1.137
+[2026-12-30T16:37:04.602697] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_7530 initiated for amount $332
+[2026-12-30T16:37:04.838290] [DATABASE_ENGINE] [16584] [INFO] - Connection pool expanded. Active connections: 7494
+[2026-12-30T16:37:04.838433] [PAYMENT_GATEWAY] [13436] [INFO] - Transaction txn_6510 initiated for amount $422

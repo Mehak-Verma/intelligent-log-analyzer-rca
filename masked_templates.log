@@ -1,0 +1,294 @@
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 3831ms for session_112.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 3662ms for session_463.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [ERROR] - Gateway timeout connecting to external provider IP <NUMERIC>.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 9908ms for session_211.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 4355ms for session_499.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 7335ms for session_427.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 8829ms for session_34.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 8769ms for session_254.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 4706ms for session_422.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 7641ms for session_112.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 6840ms for session_426.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [ERROR] - Gateway timeout connecting to external provider IP <NUMERIC>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 4467ms for session_200.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [ERROR] - Connection lost to replica node IP <NUMERIC>. Retrying.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [ERROR] - Gateway timeout connecting to external provider IP <NUMERIC>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 7407ms for session_279.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [ERROR] - Connection lost to replica node IP <NUMERIC>. Retrying.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 9408ms for session_108.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 5298ms for session_341.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 5105ms for session_270.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 8143ms for session_282.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 5786ms for session_102.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [ERROR] - Transaction <ID_REF> declined: Insufficient funds.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 4454ms for session_240.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 5029ms for session_157.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 1195ms for session_446.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 4245ms for session_100.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [ERROR] - Connection lost to replica node IP <NUMERIC>. Retrying.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [ERROR] - Transaction <ID_REF> declined: Insufficient funds.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 8471ms for session_213.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 2856ms for session_294.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [ERROR] - Gateway timeout connecting to external provider IP <NUMERIC>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [ERROR] - Connection lost to replica node IP <NUMERIC>. Retrying.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 1101ms for session_72.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [ERROR] - Connection lost to replica node IP <NUMERIC>. Retrying.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 5931ms for session_329.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [ERROR] - Deadlock detected on transaction <ID_REF>. Rolling back.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [ERROR] - Transaction <ID_REF> declined: Insufficient funds.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 7629ms for session_199.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 4686ms for session_261.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [ERROR] - Gateway timeout connecting to external provider IP <NUMERIC>.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 5233ms for session_93.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [ERROR] - Unauthorized access attempt detected from IP <NUMERIC> for <ID_REF>.<NUMERIC>.<NUMERIC>.<NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 8345ms for session_227.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [ERROR] - Connection lost to replica node IP <NUMERIC>. Retrying.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 4676ms for session_286.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 5008ms for session_423.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 6765ms for session_378.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 2119ms for session_320.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [ERROR] - Password validation failed for <ID_REF> due to timeout.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [ERROR] - Gateway timeout connecting to external provider IP <NUMERIC>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 3434ms for session_371.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [ERROR] - Password validation failed for <ID_REF> due to timeout.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 1145ms for session_17.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 1476ms for session_445.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [ERROR] - Transaction <ID_REF> declined: Insufficient funds.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [ERROR] - Unauthorized access attempt detected from IP <NUMERIC> for <ID_REF>.<NUMERIC>.<NUMERIC>.<NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 4968ms for session_224.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 3572ms for session_270.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [ERROR] - Password validation failed for <ID_REF> due to timeout.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 1840ms for session_175.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [ERROR] - Password validation failed for <ID_REF> due to timeout.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [ERROR] - Gateway timeout connecting to external provider IP <NUMERIC>.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 1710ms for session_164.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 6888ms for session_321.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 9148ms for session_443.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [ERROR] - Gateway timeout connecting to external provider IP <NUMERIC>.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 1939ms for session_498.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [ERROR] - Transaction <ID_REF> declined: Insufficient funds.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 4135ms for session_293.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - Token <ID_REF> refreshed successfully.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 3841ms for session_87.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [ERROR] - Deadlock detected on transaction <ID_REF>. Rolling back.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 7178ms for session_151.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Invoice compiled for <ID_REF>.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 2110ms for session_394.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [ERROR] - Password validation failed for <ID_REF> due to timeout.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 5535ms for session_269.
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User profile requested for <ID_REF>.
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Query optimization executed in 8793ms for session_499.
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Payment gateway handshake successful with provider IP <NUMERIC>
+[<TIMESTAMP>] [AUTH_SERVICE] [<NUMERIC>] [INFO] - User login successful for session <ID_REF> from IP <IP_ADDRESS>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
+[<TIMESTAMP>] [DATABASE_ENGINE] [<NUMERIC>] [INFO] - Connection pool expanded. Active connections: <NUMERIC>
+[<TIMESTAMP>] [PAYMENT_GATEWAY] [<NUMERIC>] [INFO] - Transaction <ID_REF> initiated for amount $<NUMERIC>
